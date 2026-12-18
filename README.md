@@ -31,6 +31,7 @@ Horizonte: mensual, noviembre 2026 a marzo 2028 (17 meses). Locale es_CL.
 ## Lógica principal
 
 - **Costo en plaza** = FOB USD × factor sobre FOB × tipo de cambio.
+- **PVP** (Productos, col. N) = costo en plaza × (1 + IVA) / ((1 − margen objetivo) × (1 − acuerdos) × (1 − margen frontal)), redondeado a la terminación 90. El margen objetivo sale de la tabla por formato y sabor en Parámetros (`p_MgFormato`) y se ve en Productos, col. W. Los squeeze están calibrados para mantener su PVP (mayonesa 25%, ketchup 35%, mostaza 56%). El DPK 490 de mayonesa tiene su PVP escrito a mano.
 - **Precio lista Walmart** = PVP bruto / (1 + IVA) × (1 − margen frontal retail).
 - **Ventas netas** = precio lista − acuerdos comerciales (rappel, no devolución, merma, centralización, B2B, descuento).
 - **Sell-out** = salas activas × rotación (unid/sala/semana) × semanas por mes × estacionalidad × mix del SKU en la cadena.
