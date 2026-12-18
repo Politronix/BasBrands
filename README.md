@@ -14,7 +14,7 @@ Horizonte: mensual, noviembre 2026 a marzo 2028 (17 meses). Locale es_CL.
 | Parámetros | Todos los supuestos escalares editables (rangos con nombre `p_*` y tarifas Globalship `g_*`) |
 | Productos | 21 SKU Aliex: FOB, unidades por caja, capacidad de contenedor, cajas por pallet, PVP, switch Activo y surtido por cadena, mix calculado |
 | Supuestos mensuales | Salas activas por cadena, ajuste manual de contenedores (+/−), estacionalidad, degustaciones, marketing digital, fijo Rodrigo Mena, aportes |
-| Competencia | Mayonesa Juan Bas vs. competencia (Supreme, Kraft, Gourmet): PVP y costo por kg, margen frontal, sobreprecio por kg tolerable y margen al PVP máximo tolerable |
+| Competencia | Mayonesa Juan Bas vs. competencia (Supreme, Kraft, Gourmet): comparación uno a uno con cada competidor del mismo formato: diferencia de PVP en góndola y por kg, precio a la cadena por kg, margen frontal, PVP máximo tolerable y margen a ese PVP |
 | Cadena de valor | FOB → costo en plaza → PVP → precio lista Walmart → acuerdos desagregados → precio neto → margen, por SKU |
 | Contenedor | Contenedor 20' mix según el mix de compra; control de cubicaje |
 | Demanda | Cálculo automático de contenedores que llegan; por SKU y mes: sell-out, llenado de cañería, sell-in, llegadas, stock, ventas, costo, cajas y pallets |
