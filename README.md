@@ -63,3 +63,38 @@ Horizonte: mensual, noviembre 2026 a marzo 2028 (17 meses). Locale es_CL.
 ## Nota sobre el horizonte
 
 A Aliex se le paga antes de la llegada (anticipo = llegada − producción − tránsito; saldo = llegada − tránsito). Para no subestimar los pagos de feb y mar 2028, el Flujo de caja asume que después de marzo 2028 siguen llegando contenedores al mismo ritmo del último mes (`Demanda!U15`), y registra sus anticipos y saldos dentro del horizonte.
+
+---
+
+# Bas Brands retail: squeeze y ajíes
+
+Segundo modelo en Google Sheets: [Bas Brands retail: squeeze y ajíes](https://docs.google.com/spreadsheets/d/1W-z3_RIkc3PtCWfezBcw81FMP2-2_6cQvKEYk0PJRdU/edit). Es una copia reducida del modelo de arriba, que sigue sin cambios. Horizonte: noviembre 2026 a marzo 2029 (29 meses).
+
+## Productos
+
+| Producto | Origen | Categoría de acuerdos |
+|---|---|---|
+| Mostaza Juan Bas squeeze 370 g | Importado, Aliex | Mostaza |
+| Mayonesa "Original" Juan Bas squeeze 340 g | Importado, Aliex | Mayonesa |
+| Ají tradicional Juan Bas squeeze | Maquila en Chile | Ajíes |
+| Ají jalapeño Juan Bas squeeze | Maquila en Chile | Ajíes |
+
+## Diferencias con el modelo original
+
+- **Acuerdos comerciales** (antes "Retail Walmart"): margen frontal y acuerdos por categoría. Los rangos `p_MgFrontal`, `p_Rappel`, `p_Merma`, etc. tienen 3 columnas y se leen con `INDEX(p_X;MATCH(categoría;p_Categorias;0))`.
+- **Rotación** directa por producto y cadena en Productos, sin tablas de mix por sabor y formato.
+- **Maquila de ajíes**: la compra mensual cubre el sell-in más la cobertura (`p_CoberturaAji`), en cajas completas y respetando el pedido mínimo. No pasa por contenedores, FOB ni tipo de cambio.
+- **Crédito de la planta** (`p_CreditoAji`, 30 días): desfasa el pago en el Flujo de caja. Si los días no son múltiplo de 30, el pago se reparte entre dos meses. No cambia el EBITDA. El IVA de la compra es crédito fiscal en el mes de la factura.
+- **Costo de los ajíes**: mientras no haya cotización se usa el máximo que permite el PVP con el margen objetivo (36%). Al escribir el costo cotizado, este lo reemplaza.
+- **Mercado ajíes**: estimación de la rotación y precios de referencia, con fuentes.
+- Salen Competencia, Sensibilidad Aliex y Hoja 2.
+
+## Resultados con los supuestos actuales
+
+- Ventas netas $333,3M; margen bruto 29,5%; EBITDA $9,0M (2,7%).
+- 6 contenedores, cada uno cubre unos 4,4 meses de venta. Caja mínima $37,3M en diciembre 2027; caja final $61,9M.
+
+## Pendientes de confirmar
+
+- **Gasto de Rodrigo Mena**: en el EERR del modelo original la fila solo tiene fórmulas hasta febrero 2027, y aquí se mantuvo igual. Si el gasto sigue todo el período, el EBITDA baja a ≈ -$6,6M y la caja mínima a ≈ $29,9M.
+- Ajíes: gramaje, PVP, unidades por caja y por pallet, costo, flete, pedido mínimo, acuerdos y rotación (estimada, no medida).
