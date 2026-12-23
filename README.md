@@ -87,14 +87,14 @@ Segundo modelo en Google Sheets: [Bas Brands retail: squeeze y ajíes](https://d
 - **Crédito de la planta** (`p_CreditoAji`, 30 días): desfasa el pago en el Flujo de caja. Si los días no son múltiplo de 30, el pago se reparte entre dos meses. No cambia el EBITDA. El IVA de la compra es crédito fiscal en el mes de la factura.
 - **Costo de los ajíes**: mientras no haya cotización se usa el máximo que permite el PVP con el margen objetivo (36%). Al escribir el costo cotizado, este lo reemplaza.
 - **Mercado ajíes**: estimación de la rotación y precios de referencia, con fuentes.
+- **Gasto de Rodrigo Mena**: va en los 29 meses. En el EERR del modelo original esa fila solo tiene fórmulas hasta febrero 2027; sin ese gasto el EBITDA sería $9,0M.
 - Salen Competencia, Sensibilidad Aliex y Hoja 2.
 
 ## Resultados con los supuestos actuales
 
-- Ventas netas $333,3M; margen bruto 29,5%; EBITDA $9,0M (2,7%).
-- 6 contenedores, cada uno cubre unos 4,4 meses de venta. Caja mínima $37,3M en diciembre 2027; caja final $61,9M.
+- Ventas netas $333,3M; margen bruto 29,5%; EBITDA -$6,6M (-2,0%), con el gasto de Rodrigo Mena en todo el período.
+- 6 contenedores, cada uno cubre unos 4,4 meses de venta. Caja mínima $29,9M en abril 2028; caja final $46,8M.
 
 ## Pendientes de confirmar
 
-- **Gasto de Rodrigo Mena**: en el EERR del modelo original la fila solo tiene fórmulas hasta febrero 2027, y aquí se mantuvo igual. Si el gasto sigue todo el período, el EBITDA baja a ≈ -$6,6M y la caja mínima a ≈ $29,9M.
 - Ajíes: gramaje, PVP, unidades por caja y por pallet, costo, flete, pedido mínimo, acuerdos y rotación (estimada, no medida).
