@@ -85,6 +85,7 @@ Segundo modelo en Google Sheets: [Bas Brands retail: squeeze y ajíes](https://d
 - **Venta y rotación** (Parámetros): 800 mostazas, 500 mayonesas y 700 ajíes al mes como total de 102 salas Líder Hiper. La rotación por sala se calcula desde ahí. Los ajíes se reparten 60% tradicional y 40% jalapeño (supuesto).
 - **Maquila de ajíes**: se compra por lote de 1 tonelada entre los dos ajíes, repartido según la venta y en cajas completas. Cuando falta uno se pide el lote completo. Vida útil de 12 meses, con control de vencimiento en el Resumen (mide el stock en bodega, no el de la sala).
 - **Logística de ajíes**: la planta entrega en Globalship con el flete incluido en el costo. Pagan recepción, almacenaje, preparación y despacho a Walmart, sin descarga de contenedor.
+- **Llenado de cañería**: cajas por sala nueva para cada producto y cadena (Parámetros), con los meses de venta que representa.
 - **Ventas por origen**: EERR y Resumen separan Perú (mostaza y mayonesa) y Chile (ajíes).
 - **Crédito de la planta** (`p_CreditoAji`, 30 días, un valor por ají): desfasa el pago en el Flujo de caja. Si los días no son múltiplo de 30, el pago se reparte entre dos meses. No cambia el EBITDA. El IVA de la compra es crédito fiscal en el mes de la factura.
 - **Costo de los ajíes**: mientras no haya cotización se usa el máximo que permite el PVP con el margen objetivo (36%). Al escribir el costo cotizado, este lo reemplaza.
