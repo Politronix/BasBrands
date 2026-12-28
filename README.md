@@ -82,25 +82,20 @@ Segundo modelo en Google Sheets: [Bas Brands retail: squeeze y ajíes](https://d
 ## Diferencias con el modelo original
 
 - **Acuerdos comerciales** (antes "Retail Walmart"): margen frontal y acuerdos por categoría. Los rangos `p_MgFrontal`, `p_Rappel`, `p_Merma`, etc. tienen 3 columnas y se leen con `INDEX(p_X;MATCH(categoría;p_Categorias;0))`.
-- **Rotación**: mostaza y mayonesa se calculan en Parámetros como rotación total de la línea (20 unid/sala/semana en Líder Hiper) por la parte de cada producto (15% y 60%). Los ajíes salen de Mercado ajíes, que usa la misma rotación total. Ya no hay tablas de mix por formato.
-- **Escenario de venta** (`p_Escenario`, en Parámetros): "Modelo" usa 80 salas y la rotación anterior; "Fernando" usa 800 mostazas, 500 mayonesas y 600 ajíes al mes como total de 50 salas. El Resumen muestra el escenario activo (hoy: Fernando).
+- **Venta y rotación** (Parámetros): 800 mostazas, 500 mayonesas y 600 ajíes al mes como total de 50 salas Líder Hiper, según Fernando Yañez. La rotación por sala se calcula desde ahí. Los ajíes se reparten 60% tradicional y 40% jalapeño (supuesto).
 - **Maquila de ajíes**: la compra mensual cubre el sell-in más la cobertura (`p_CoberturaAji`), en cajas completas y respetando el pedido mínimo. No pasa por contenedores, FOB ni tipo de cambio.
 - **Crédito de la planta** (`p_CreditoAji`, 30 días, un valor por ají): desfasa el pago en el Flujo de caja. Si los días no son múltiplo de 30, el pago se reparte entre dos meses. No cambia el EBITDA. El IVA de la compra es crédito fiscal en el mes de la factura.
 - **Costo de los ajíes**: mientras no haya cotización se usa el máximo que permite el PVP con el margen objetivo (36%). Al escribir el costo cotizado, este lo reemplaza.
 - **Parámetros por ají**: crédito, inicio de ventas, cobertura, costo, flete, margen y pedido mínimo tienen una columna para cada ají.
-- **Mercado ajíes**: estimación de la rotación y precios de referencia, con fuentes.
-- **Gasto de Rodrigo Mena**: va en los 29 meses. En el EERR del modelo original esa fila solo tiene fórmulas hasta febrero 2027; sin ese gasto el EBITDA sería $9,0M.
+- **Mercado ajíes**: precios de referencia, con fuentes.
+- **Gasto de Rodrigo Mena**: va en los 29 meses. En el EERR del modelo original esa fila solo tiene fórmulas hasta febrero 2027.
 - Salen Competencia, Sensibilidad Aliex y Hoja 2.
 
 ## Resultados con los supuestos actuales
 
-Escenario Modelo:
-
-- Ventas netas $333,3M; margen bruto 29,5%; EBITDA -$6,6M (-2,0%), con el gasto de Rodrigo Mena en todo el período.
-- 6 contenedores, cada uno cubre unos 4,4 meses de venta. Caja mínima $29,7M en abril 2028; caja final $46,4M (plazo de pago Walmart: 1,5 meses).
-
-Escenario Fernando: ventas netas $90,0M; EBITDA -$56,6M; 2 contenedores, cada uno cubre unos 17 meses de venta; caja final $6,5M.
+- Ventas netas $90,0M; margen bruto 35,4%; EBITDA -$56,6M, con el gasto de Rodrigo Mena en todo el período.
+- 2 contenedores, cada uno cubre unos 17 meses de venta. Caja final y mínima $6,5M en marzo 2029 (plazo de pago Walmart: 1,5 meses).
 
 ## Pendientes de confirmar
 
-- Ajíes: gramaje, PVP, unidades por caja y por pallet, costo, flete, pedido mínimo, acuerdos y rotación (estimada, no medida).
+- Ajíes: gramaje, PVP, unidades por caja y por pallet, costo, flete, pedido mínimo, acuerdos y reparto de la venta entre los dos.
