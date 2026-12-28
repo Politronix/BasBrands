@@ -82,20 +82,22 @@ Segundo modelo en Google Sheets: [Bas Brands retail: squeeze y ajíes](https://d
 ## Diferencias con el modelo original
 
 - **Acuerdos comerciales** (antes "Retail Walmart"): margen frontal y acuerdos por categoría. Los rangos `p_MgFrontal`, `p_Rappel`, `p_Merma`, etc. tienen 3 columnas y se leen con `INDEX(p_X;MATCH(categoría;p_Categorias;0))`.
-- **Venta y rotación** (Parámetros): 800 mostazas, 500 mayonesas y 600 ajíes al mes como total de 50 salas Líder Hiper, según Fernando Yañez. La rotación por sala se calcula desde ahí. Los ajíes se reparten 60% tradicional y 40% jalapeño (supuesto).
-- **Maquila de ajíes**: la compra mensual cubre el sell-in más la cobertura (`p_CoberturaAji`), en cajas completas y respetando el pedido mínimo. No pasa por contenedores, FOB ni tipo de cambio.
+- **Venta y rotación** (Parámetros): 800 mostazas, 500 mayonesas y 700 ajíes al mes como total de 102 salas Líder Hiper. La rotación por sala se calcula desde ahí. Los ajíes se reparten 60% tradicional y 40% jalapeño (supuesto).
+- **Maquila de ajíes**: se compra por lote de 1 tonelada entre los dos ajíes, repartido según la venta y en cajas completas. Cuando falta uno se pide el lote completo. Vida útil de 12 meses, con control de vencimiento en el Resumen (mide el stock en bodega, no el de la sala).
+- **Logística de ajíes**: la planta entrega en Globalship con el flete incluido en el costo. Pagan recepción, almacenaje, preparación y despacho a Walmart, sin descarga de contenedor.
+- **Ventas por origen**: EERR y Resumen separan Perú (mostaza y mayonesa) y Chile (ajíes).
 - **Crédito de la planta** (`p_CreditoAji`, 30 días, un valor por ají): desfasa el pago en el Flujo de caja. Si los días no son múltiplo de 30, el pago se reparte entre dos meses. No cambia el EBITDA. El IVA de la compra es crédito fiscal en el mes de la factura.
 - **Costo de los ajíes**: mientras no haya cotización se usa el máximo que permite el PVP con el margen objetivo (36%). Al escribir el costo cotizado, este lo reemplaza.
-- **Parámetros por ají**: crédito, inicio de ventas, cobertura, costo, flete, margen y pedido mínimo tienen una columna para cada ají.
+- **Parámetros por ají**: crédito, inicio de ventas, cobertura, costo, margen y vida útil tienen una columna para cada ají.
 - **Mercado ajíes**: precios de referencia, con fuentes.
 - **Gasto de Rodrigo Mena**: va en los 29 meses. En el EERR del modelo original esa fila solo tiene fórmulas hasta febrero 2027.
 - Salen Competencia, Sensibilidad Aliex y Hoja 2.
 
 ## Resultados con los supuestos actuales
 
-- Ventas netas $90,0M; margen bruto 35,4%; EBITDA -$56,6M, con el gasto de Rodrigo Mena en todo el período.
-- 2 contenedores, cada uno cubre unos 17 meses de venta. Caja final y mínima $6,5M en marzo 2029 (plazo de pago Walmart: 1,5 meses).
+- Ventas netas $100,8M (Perú $76,4M y Chile $24,5M); margen bruto 35,4%; EBITDA -$57,6M.
+- 2 contenedores y 6 lotes de ají. Caja final y mínima $6,7M en marzo 2029.
 
 ## Pendientes de confirmar
 
-- Ajíes: gramaje, PVP, unidades por caja y por pallet, costo, flete, pedido mínimo, acuerdos y reparto de la venta entre los dos.
+- Ajíes: gramaje, PVP, unidades por caja y por pallet, costo, acuerdos y reparto de la venta entre los dos.
