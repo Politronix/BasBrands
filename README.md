@@ -83,7 +83,7 @@ Segundo modelo en Google Sheets: [Bas Brands retail: squeeze y ajíes](https://d
 
 - **Acuerdos comerciales** (antes "Retail Walmart"): margen frontal y acuerdos por categoría. Los rangos `p_MgFrontal`, `p_Rappel`, `p_Merma`, etc. tienen 3 columnas y se leen con `INDEX(p_X;MATCH(categoría;p_Categorias;0))`.
 - **Rotación**: mostaza y mayonesa se calculan en Parámetros como rotación total de la línea (20 unid/sala/semana en Líder Hiper) por la parte de cada producto (15% y 60%). Los ajíes salen de Mercado ajíes, que usa la misma rotación total. Ya no hay tablas de mix por formato.
-- **Escenario de venta** (`p_Escenario`, en Parámetros): "Modelo" usa 80 salas y la rotación anterior; "Fernando" usa 800 mostazas, 500 mayonesas y 600 ajíes al mes como total de 50 salas. El Resumen muestra el escenario activo.
+- **Escenario de venta** (`p_Escenario`, en Parámetros): "Modelo" usa 80 salas y la rotación anterior; "Fernando" usa 800 mostazas, 500 mayonesas y 600 ajíes al mes como total de 50 salas. El Resumen muestra el escenario activo (hoy: Fernando).
 - **Maquila de ajíes**: la compra mensual cubre el sell-in más la cobertura (`p_CoberturaAji`), en cajas completas y respetando el pedido mínimo. No pasa por contenedores, FOB ni tipo de cambio.
 - **Crédito de la planta** (`p_CreditoAji`, 30 días, un valor por ají): desfasa el pago en el Flujo de caja. Si los días no son múltiplo de 30, el pago se reparte entre dos meses. No cambia el EBITDA. El IVA de la compra es crédito fiscal en el mes de la factura.
 - **Costo de los ajíes**: mientras no haya cotización se usa el máximo que permite el PVP con el margen objetivo (36%). Al escribir el costo cotizado, este lo reemplaza.
